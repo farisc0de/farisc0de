@@ -21,8 +21,6 @@
 
 <br />
 
-<a href="https://app.daily.dev/fariscode"><img src="https://api.daily.dev/devcards/v2/w5rEv9aWD.png?type=default&r=mrp" align="right" width="200" alt="Faris AL-Otaibi's Dev Card"/></a>
-
 
 I am a Senior Software Engineer, Back-End Web Developer, and DevOps Engineer, I also make cool Open-Source projects 😁
 
