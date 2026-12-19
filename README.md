@@ -23,7 +23,6 @@
 
 <br />
 
-
 I am a Senior Software Engineer, Back-End Web Developer, and DevOps Engineer, I also make cool Open-Source projects 😁
 
 - 🔭 I’m currently working on [ **Uploady** ]
@@ -38,13 +37,13 @@ I am a Senior Software Engineer, Back-End Web Developer, and DevOps Engineer, I 
 
 ## 👨‍💻 About Me
 
-I'm a software developer who's worked on over 20 projects. I've also worked on a few startup ideas and businesses, including ArabLine Tech, ThunderHost, ShorttyCo, and PostAlpha, all of which failed (:
+I’m an Engineering Consultant specializing in Platform Engineering, DevOps, Linux, and infrastructure automation. I work with large-scale data platforms, focusing on reliability, performance, and observability.
 
-I am familiar with Linux-based systems and how to administer them, as well as Git and Github, which I have used to host my projects such as PhpSanitization and Uploady.
+I’ve worked on 20+ software projects, including open-source projects like Uploady and PhpSanitization.
 
-I've completed over 80 courses in over 10 different topics, including SMM, Web Design and Development, DevOps, Linux Management, and others.
+I hold a BSc in Computer Science and certifications in RHCSA and ITIL 4 Foundation.
 
-I have a nano degree in Full Stack JavaScript Development, and I am ITIL v4 Foundation certified; I am currently studying for the IELTS exam.
+Outside of tech, I’m a movie, TV series, and music enthusiast.
 
 ## 🔧 Development Stack
 <div align="left">
