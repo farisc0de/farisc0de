@@ -2,7 +2,9 @@
 
 ![Header](https://raw.githubusercontent.com/farisc0de/farisc0de/main/header.png)
 
-<img src="https://readme-typing-svg.herokuapp.com?color=B14C53ff&vCenter=true&width=425&height=85&lines=%22Make+it+lean%2C+make+it+fast%2C+make+it+work%22" align="center" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=F07544&center=true&vCenter=true&width=550&height=45&lines=Understand+it.+Simplify+it.+Automate+it." alt="Understand it. Simplify it. Automate it." />
+</p>
 
 # Hi there, I am Faris 👋
 
